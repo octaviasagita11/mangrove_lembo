@@ -1,0 +1,11 @@
+streamlit>=1.40
+streamlit-image-coordinates
+numpy
+pandas
+pillow
+rasterio
+torch
+torchvision
+timm
+opencv-python-headless
+# git+https://github.com/ChaoningZhang/MobileSAM.git
