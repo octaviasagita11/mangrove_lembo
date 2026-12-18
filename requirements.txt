@@ -8,4 +8,4 @@ torch
 torchvision
 timm
 opencv-python-headless
-# git+https://github.com/ChaoningZhang/MobileSAM.git
+git+https://github.com/ChaoningZhang/MobileSAM.git
